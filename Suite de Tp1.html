@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <title>TP JavaScript - Exercices 2, 3 et 4</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <section>
+        <h2>Exercice 2 : Validation Email</h2>
+        <input type="text" id="emailInput" placeholder="Entrez votre email">
+        <button onclick="verifierEmail()">Vérifier</button>
+        <p id="resultatEmail"></p>
+    </section>
+
+    <hr>
+
+    <section>
+        <h2>Exercice 3 : Trier une liste</h2>
+        <p>Liste originale : [45, 2, 89, 12, 7, 33]</p>
+        <button onclick="afficherTri()">Trier la liste</button>
+        <p id="resultatTri"></p>
+    </section>
+
+    <hr>
+
+    <section>
+        <h2>Exercice 4 : Somme des mesures de temps</h2>
+        
+        <div class="temps-input">
+            <p>Entrer le premier temps :</p>
+            Heure(s) <input type="number" id="h1"> 
+            Minute(s) <input type="number" id="m1"> 
+            Seconde(s) <input type="number" id="s1">
+        </div>
+
+        <div class="temps-input">
+            <p>Entrer le deuxième temps :</p>
+            Heure(s) <input type="number" id="h2"> 
+            Minute(s) <input type="number" id="m2"> 
+            Seconde(s) <input type="number" id="s2">
+        </div>
+
+        <div class="temps-input">
+            <p>Entrer le troisième temps :</p>
+            Heure(s) <input type="number" id="h3"> 
+            Minute(s) <input type="number" id="m3"> 
+            Seconde(s) <input type="number" id="s3">
+        </div>
+
+        <div class="resultat-total">
+            <p>Total des trois temps :</p>
+            Jour(s) <input type="text" id="resJ" readonly>
+            Heure(s) <input type="text" id="resH" readonly>
+            Minute(s) <input type="text" id="resM" readonly>
+            Seconde(s) <input type="text" id="resS" readonly>
+        </div>
+
+        <div class="buttons">
+            <button onclick="calculerSommeTemps()">Somme</button>
+            <button onclick="effacerFormulaire()">Effacer</button>
+        </div>
+    </section>
+
+    <script src="myScript.js"></script>
+</body>
+</html>

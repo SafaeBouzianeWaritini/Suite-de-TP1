@@ -1,0 +1,39 @@
+body {
+    font-family: Arial, sans-serif;
+    padding: 20px;
+    line-height: 1.6;
+}
+
+section {
+    margin-bottom: 30px;
+    border: 1px solid #ccc;
+    padding: 15px;
+    background-color: #f9f9f9;
+}
+
+h2 {
+    color: #a00;
+    border-bottom: 1px dashed #ccc;
+}
+
+input[type="number"], input[type="text"] {
+    width: 60px;
+    margin-right: 10px;
+}
+
+#emailInput {
+    width: 250px;
+}
+
+.temps-input, .resultat-total {
+    margin-bottom: 10px;
+}
+
+.buttons {
+    margin-top: 15px;
+}
+
+button {
+    cursor: pointer;
+    padding: 5px 15px;
+}
